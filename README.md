@@ -1,3 +1,4 @@
-# AR_APK1
+# AR_Projects
 
-Freelance project based on commercial design of Arch. Visualization
+Augmented reality APK files for Architectural Visualization
+It perfectly works on Android devices
